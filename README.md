@@ -1,4 +1,4 @@
-# Flour Mill ERP & Accounting v2.1.0
+# Flour Mill ERP & Accounting v3.0.0
 
 **Complete Digital Accounting & Automation for Flour Mills (Windows 10 / 11, 64-bit)**
 
@@ -7,8 +7,8 @@
 ## Quick Links
 - **Website & Feature Overview (English / Urdu):** [https://nimble-zuccutto-4071a8.netlify.app](https://nimble-zuccutto-4071a8.netlify.app)
 - **GitHub Pages Mirror:** [https://qasim278rb-creator.github.io/flourmill-erp-download/](https://qasim278rb-creator.github.io/flourmill-erp-download/)
-- **Download 30-Day Free Trial (`v2.1.0`, 39.99 MB Self-Contained):** [Download FlourMillERP_Setup_v2.1.0.exe](https://github.com/qasim278rb-creator/flourmill-erp-download/releases/download/v2.1.0/FlourMillERP_Setup_v2.1.0.exe)
-- **All Releases:** [Releases Page](https://github.com/qasim278rb-creator/flourmill-erp-download/releases/tag/v2.1.0)
+- **Download 30-Day Free Trial (`v3.0.0`, 39.99 MB Self-Contained):** [Download FlourMillERP_Setup_v3.0.0.exe](https://github.com/qasim278rb-creator/flourmill-erp-download/releases/download/v3.0.0/FlourMillERP_Setup_v3.0.0.exe)
+- **All Releases:** [Releases Page](https://github.com/qasim278rb-creator/flourmill-erp-download/releases/tag/v3.0.0)
 - **Live Demo & Licensing Support (WhatsApp):** [+92 334 7013278](https://api.whatsapp.com/send?phone=923347013278&text=Assalam-o-Alaikum%2C%20I%20want%20a%20demo%20of%20Flour%20Mill%20ERP) (Miller Rashid Mehmood)
 
 ## Key Features
